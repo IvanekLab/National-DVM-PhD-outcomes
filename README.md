@@ -1,6 +1,6 @@
 **Nation-wide Assessment of DVM/PhD Training Program Efficacy**
 
-*Authors*
+*Authors:*
 Renata Ivanek, Tammy R. Dugas, Sandra Godden, Kelsey Hart, Samuel L. Jones, Agricola Odoi, Gireesh Rajashekara, 
 Daniel Regan, Marulasiddappa Suresh, Colleen Hegg, Michael L. Atchison, Bethany P. Cummings
 
