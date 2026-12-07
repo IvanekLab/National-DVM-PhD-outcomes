@@ -1,10 +1,10 @@
-Nation-wide Assessment of DVM/PhD Training Program Efficacy
-Authors
+**Nation-wide Assessment of DVM/PhD Training Program Efficacy**
 
+*Authors*
 Renata Ivanek, Tammy R. Dugas, Sandra Godden, Kelsey Hart, Samuel L. Jones, Agricola Odoi, Gireesh Rajashekara, 
 Daniel Regan, Marulasiddappa Suresh, Colleen Hegg, Michael L. Atchison, Bethany P. Cummings
 
-Overview
+*Overview*
 
 This repository contains two R scripts for fixed effect and mixed method statistical analysis of 
 a dataset contributed by DVM/PhD programs in the USA for nation-wide assessment of DVM/PhD training program efficacy.
@@ -20,7 +20,7 @@ To run the scripts, import your own data.
 | `CD national data-mixed methods-FINAL-v7-GIT.R` | Hierarchical statistical analysis using mixed effects models |
 
 Requirements
-    R (≥ 4.0.0)
+    R (≥ 4.2.3)
     Required packages listed at the top of each script
 
 Usage
